@@ -7,6 +7,8 @@
 
 //oh otherwish. why not UFCS arlive for C++? and me. why. 
 
+//git push story not good for me. this time.
+
 template <class T>
 class PrayOLityQueue {
 public:
