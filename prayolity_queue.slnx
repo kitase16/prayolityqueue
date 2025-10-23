@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="prayolity_queue.vcxproj" Id="e6c12a88-7a3b-49c1-897b-554849def27b" />
+</Solution>
